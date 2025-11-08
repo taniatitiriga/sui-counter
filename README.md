@@ -28,6 +28,8 @@ sui client publish
 
 # Understand it
 
-This contract is used to **create** a counter. A counter does what a counter should do: it counts: 1, 2, 3, ... 
+This contract is used to **create** a counter. A counter does what a counter should do: it counts: 1, 2, 3, ... .
+
 You can **increment** the number, but only as much as `u64` lets you - which is pretty high.
+
 That's it.
